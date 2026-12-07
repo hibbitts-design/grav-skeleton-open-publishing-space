@@ -1,3 +1,11 @@
+# v2.6.13
+## 12/07/2026
+
+1. [](#improved)
+    * The skeleton package gets its plugins and themes from their main branches, as Grav and Trilby Media renamed master to main, and the 1.7 package builds with Grav 1.7.53.12
+    * Section 2's learning objectives stay a separate paragraph when the guide is moved to Docsify
+    * README: the converters' new addresses, and the bridge is now the Grav Docsify Bridge
+
 # v2.6.12
 ## 11/16/2026
 
