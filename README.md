@@ -43,7 +43,7 @@ Grav Open Publishing Space is a good fit when you:
 
 Other options might be better when you:
 
-- Want a dedicated reading site, such as for open textbooks and course readers, with a table of contents on every page – consider [Grav Helios Open Reader](https://github.com/hibbitts-design/grav-skeleton-helios-open-reader), built on the premium Helios theme
+- Want a dedicated reading site, such as for open textbooks and course readers, with a table of contents on every page, Helios's app-like design and its wide range of built-in components – consider [Grav Helios Open Reader](https://github.com/hibbitts-design/grav-skeleton-helios-open-reader), the Grav Premium Helios option
 - Want a course site alongside your LMS, with modules and a course blog – consider [Grav Open Course Hub](https://github.com/hibbitts-design/grav-skeleton-course-hub), or [Grav Open MultiCourse Hub](https://github.com/hibbitts-design/grav-skeleton-multicourse-hub) for several courses
 - Want zero-server publishing directly from GitHub – consider [Docsify-This](https://docsify-this.net)
 - Need comments, memberships, or newsletters built in
