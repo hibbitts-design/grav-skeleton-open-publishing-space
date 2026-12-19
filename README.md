@@ -105,7 +105,7 @@ For more, see the [Quark Open Publishing README](https://github.com/hibbitts-des
 
 The homepage, **Guides** (`00.guides`), is a Guides List page with a card for each guide (the same page type as Grav Helios Open Reader's readers list), as in the [multi-guide demo](https://demo.hibbittsdesign.org/grav-open-publishing-quark2-guides/). The **Sample Guide** (`02.sample-guide`) is a second guide to start your own from, with writing prompts on each page – turn on **Published** to add its card.
 
-Or set up a guide from your own answers (its title, sections and licence) in the [Docsify Site Starter](https://docsify-site-starter.hibbittsdesign.org/), publish it to GitHub or Codeberg, and move it here with the [Grav Docsify Bridge](https://grav-docsify-bridge.hibbittsdesign.org/).
+Or set up a guide from your own answers (its title, sections and licence) in the [Docsify Site Starter](https://docsify-site-starter.hibbittsdesign.org/), download it, and move it here with the [Grav Docsify Bridge](https://grav-docsify-bridge.hibbittsdesign.org/).
 
 Each guide has **Hide from Menu** turned on (on the **Advanced** tab of its home page), so it has a card instead of a menu item – turn it on for each new guide too (`visible: false` would leave a guide off the Guides page).
 
