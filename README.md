@@ -44,7 +44,7 @@ Grav Open Publishing Space is a good fit when you:
 Other options might be better when you:
 
 - Want a dedicated reading site, such as for open textbooks and course readers, with a table of contents on every page, Helios's app-like design and its wide range of built-in components – consider [Grav Helios Open Reader](https://github.com/hibbitts-design/grav-skeleton-helios-open-reader), the Grav Premium Helios option
-- Want a course site alongside your LMS, with modules and a course blog – consider [Grav Open Course Hub](https://github.com/hibbitts-design/grav-skeleton-course-hub), or [Grav Open MultiCourse Hub](https://github.com/hibbitts-design/grav-skeleton-multicourse-hub) for several courses
+- Want a companion site for one course or several, alongside your LMS – consider its twin, [Grav Open Course Space](https://github.com/hibbitts-design/grav-skeleton-open-course-space)
 - Want zero-server publishing directly from GitHub – consider [Docsify-This](https://docsify-this.net)
 - Need comments, memberships, or newsletters built in
 - Prefer fully visual drag-and-drop page builders over Markdown-based editing
@@ -104,6 +104,8 @@ For more, see the [Quark Open Publishing README](https://github.com/hibbitts-des
 ### More Than One Guide
 
 The homepage, **Guides** (`00.guides`), is a Guides List page with a card for each guide (the same page type as Grav Helios Open Reader's readers list), as in the [multi-guide demo](https://demo.hibbittsdesign.org/grav-open-publishing-quark2-guides/). The **Sample Guide** (`02.sample-guide`) is a second guide to start your own from, with writing prompts on each page – turn on **Published** to add its card.
+
+Or set up a guide from your own answers (its title, sections and licence) in the [Docsify Site Starter](https://docsify-site-starter.hibbittsdesign.org/), publish it to GitHub or Codeberg, and move it here with the [Grav Docsify Bridge](https://grav-docsify-bridge.hibbittsdesign.org/).
 
 Each guide has **Hide from Menu** turned on (on the **Advanced** tab of its home page), so it has a card instead of a menu item – turn it on for each new guide too (`visible: false` would leave a guide off the Guides page).
 
